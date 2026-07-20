@@ -181,6 +181,10 @@ def run(TASK_ENV, args):
                     seed_list = [int(i) for i in seed_list]
                     suc_num = len(seed_list)
                     epid = max(seed_list) + 1
+            # Allow manually skipping bad CUDA/SAPIEN seeds while keeping episode numbering.
+            start_seed_env = os.environ.get("TRONCAMP_START_SEED")
+            if start_seed_env:
+                epid = max(epid, int(start_seed_env))
             print(f"Exist seed file, Start from: {epid} / {suc_num}")
 
         while suc_num < args["episode_num"]:
@@ -237,6 +241,9 @@ def run(TASK_ENV, args):
                 print(f"simulate data episode {suc_num} fail! (seed = {epid})")
                 print("Error: ", e)
                 print(" -------------")
+                if "illegal memory access" in str(e).lower():
+                    print(f"[fatal] CUDA illegal memory at seed={epid}; stop now, restart with TRONCAMP_START_SEED={epid + 1}")
+                    raise SystemExit(99)
                 fail_num += 1
                 TASK_ENV.close_env()
 

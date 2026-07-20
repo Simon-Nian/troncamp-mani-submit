@@ -12,7 +12,7 @@ kl_weight: 10.0
 chunk_size: 50 
 hidden_dim: 512
 dim_feedforward: 3200
-temporal_agg: false 
+temporal_agg: true 
 device: cuda:0
 
 # DETR parser args
