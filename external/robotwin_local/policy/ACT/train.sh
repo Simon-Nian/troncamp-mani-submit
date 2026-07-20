@@ -5,9 +5,6 @@ expert_data_num=${3}
 seed=${4}
 gpu_id=${5}
 
-DEBUG=False
-save_ckpt=True
-
 export CUDA_VISIBLE_DEVICES=${gpu_id}
 
 python3 imitate_episodes.py \

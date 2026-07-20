@@ -1,0 +1,456 @@
+[32mRender Well[0m
+============= Config =============
+
+[95mMessy Table:[0m False
+[95mRandom Background:[0m False
+[95mRandom Light:[0m False
+[95mRandom Table Height:[0m 0
+[95mRandom Head Camera Distance:[0m 0
+[94mHead Camera Config:[0m D435, True
+[94mWrist Camera Config:[0m D435, True
+[94mEmbodiment Config:[0m tron2_v5_DACH_validing
+
+==================================
+Task Name: [34mstack_bowls_three[0m
+[93m[Start Seed and Pre Motion Data Collection][0m
+[93m[ROBOTWIN_SAVE_DURING_SEARCH=1: single-pass save][0m
+Exist seed file, Start from: 5084 / 33
+saving: episode = 33
+simulate data episode 33 success! (seed = 5084)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode33.mp4`, containing [94m794[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode33/ deleted successfully.[0m
+saving: episode = 34
+simulate data episode 34 success! (seed = 5085)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode34.mp4`, containing [94m880[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode34/ deleted successfully.[0m
+saving: episode = 35
+simulate data episode 35 fail! (seed = 5086)
+saving: episode = 35
+simulate data episode 35 success! (seed = 5087)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode35.mp4`, containing [94m776[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode35/ deleted successfully.[0m
+saving: episode = 36
+simulate data episode 36 success! (seed = 5088)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode36.mp4`, containing [94m767[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode36/ deleted successfully.[0m
+saving: episode = 37
+simulate data episode 37 success! (seed = 5089)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode37.mp4`, containing [94m782[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode37/ deleted successfully.[0m
+saving: episode = 38
+simulate data episode 38 success! (seed = 5090)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode38.mp4`, containing [94m783[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode38/ deleted successfully.[0m
+saving: episode = 39
+simulate data episode 39 fail! (seed = 5091)
+saving: episode = 39
+simulate data episode 39 fail! (seed = 5092)
+saving: episode = 39
+simulate data episode 39 fail! (seed = 5093)
+saving: episode = 39
+simulate data episode 39 fail! (seed = 5094)
+saving: episode = 39
+simulate data episode 39 fail! (seed = 5095)
+saving: episode = 39
+simulate data episode 39 success! (seed = 5096)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode39.mp4`, containing [94m796[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode39/ deleted successfully.[0m
+saving: episode = 40
+simulate data episode 40 success! (seed = 5097)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode40.mp4`, containing [94m872[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode40/ deleted successfully.[0m
+saving: episode = 41
+simulate data episode 41 success! (seed = 5098)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode41.mp4`, containing [94m788[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode41/ deleted successfully.[0m
+saving: episode = 42
+simulate data episode 42 success! (seed = 5099)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode42.mp4`, containing [94m668[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode42/ deleted successfully.[0m
+saving: episode = 43
+simulate data episode 43 fail! (seed = 5100)
+saving: episode = 43
+simulate data episode 43 fail! (seed = 5101)
+saving: episode = 43
+simulate data episode 43 fail! (seed = 5102)
+saving: episode = 43
+simulate data episode 43 success! (seed = 5103)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode43.mp4`, containing [94m885[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode43/ deleted successfully.[0m
+saving: episode = 44
+simulate data episode 44 success! (seed = 5104)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode44.mp4`, containing [94m768[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode44/ deleted successfully.[0m
+saving: episode = 45
+simulate data episode 45 success! (seed = 5105)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode45.mp4`, containing [94m783[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode45/ deleted successfully.[0m
+saving: episode = 46
+simulate data episode 46 fail! (seed = 5106)
+saving: episode = 46
+simulate data episode 46 success! (seed = 5107)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode46.mp4`, containing [94m859[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode46/ deleted successfully.[0m
+saving: episode = 47
+simulate data episode 47 fail! (seed = 5108)
+saving: episode = 47
+simulate data episode 47 fail! (seed = 5109)
+saving: episode = 47
+simulate data episode 47 success! (seed = 5110)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode47.mp4`, containing [94m780[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode47/ deleted successfully.[0m
+saving: episode = 48
+simulate data episode 48 success! (seed = 5111)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode48.mp4`, containing [94m781[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode48/ deleted successfully.[0m
+saving: episode = 49
+simulate data episode 49 fail! (seed = 5112)
+saving: episode = 49
+simulate data episode 49 success! (seed = 5113)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode49.mp4`, containing [94m858[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode49/ deleted successfully.[0m
+saving: episode = 50
+simulate data episode 50 success! (seed = 5114)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode50.mp4`, containing [94m756[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode50/ deleted successfully.[0m
+saving: episode = 51
+simulate data episode 51 success! (seed = 5115)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode51.mp4`, containing [94m889[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode51/ deleted successfully.[0m
+saving: episode = 52
+simulate data episode 52 fail! (seed = 5116)
+saving: episode = 52
+simulate data episode 52 fail! (seed = 5117)
+saving: episode = 52
+simulate data episode 52 success! (seed = 5118)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode52.mp4`, containing [94m888[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode52/ deleted successfully.[0m
+saving: episode = 53
+simulate data episode 53 fail! (seed = 5119)
+saving: episode = 53
+simulate data episode 53 success! (seed = 5120)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode53.mp4`, containing [94m869[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode53/ deleted successfully.[0m
+saving: episode = 54
+simulate data episode 54 fail! (seed = 5121)
+saving: episode = 54
+simulate data episode 54 success! (seed = 5122)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode54.mp4`, containing [94m799[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode54/ deleted successfully.[0m
+saving: episode = 55
+simulate data episode 55 fail! (seed = 5123)
+saving: episode = 55
+simulate data episode 55 fail! (seed = 5124)
+saving: episode = 55
+simulate data episode 55 success! (seed = 5125)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode55.mp4`, containing [94m770[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode55/ deleted successfully.[0m
+saving: episode = 56
+simulate data episode 56 success! (seed = 5126)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode56.mp4`, containing [94m869[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode56/ deleted successfully.[0m
+saving: episode = 57
+simulate data episode 57 success! (seed = 5127)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode57.mp4`, containing [94m795[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode57/ deleted successfully.[0m
+saving: episode = 58
+simulate data episode 58 success! (seed = 5128)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode58.mp4`, containing [94m778[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode58/ deleted successfully.[0m
+saving: episode = 59
+simulate data episode 59 success! (seed = 5129)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode59.mp4`, containing [94m882[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode59/ deleted successfully.[0m
+saving: episode = 60
+simulate data episode 60 success! (seed = 5130)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode60.mp4`, containing [94m874[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode60/ deleted successfully.[0m
+saving: episode = 61
+simulate data episode 61 success! (seed = 5131)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode61.mp4`, containing [94m785[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode61/ deleted successfully.[0m
+saving: episode = 62
+simulate data episode 62 success! (seed = 5132)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode62.mp4`, containing [94m875[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode62/ deleted successfully.[0m
+saving: episode = 63
+simulate data episode 63 success! (seed = 5133)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode63.mp4`, containing [94m748[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode63/ deleted successfully.[0m
+saving: episode = 64
+simulate data episode 64 success! (seed = 5134)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode64.mp4`, containing [94m787[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode64/ deleted successfully.[0m
+saving: episode = 65
+simulate data episode 65 fail! (seed = 5135)
+saving: episode = 65
+simulate data episode 65 success! (seed = 5136)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode65.mp4`, containing [94m788[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode65/ deleted successfully.[0m
+saving: episode = 66
+simulate data episode 66 fail! (seed = 5137)
+saving: episode = 66
+simulate data episode 66 success! (seed = 5138)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode66.mp4`, containing [94m872[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode66/ deleted successfully.[0m
+saving: episode = 67
+simulate data episode 67 success! (seed = 5139)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode67.mp4`, containing [94m855[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode67/ deleted successfully.[0m
+saving: episode = 68
+simulate data episode 68 success! (seed = 5140)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode68.mp4`, containing [94m869[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode68/ deleted successfully.[0m
+saving: episode = 69
+simulate data episode 69 fail! (seed = 5141)
+saving: episode = 69
+simulate data episode 69 success! (seed = 5142)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode69.mp4`, containing [94m883[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode69/ deleted successfully.[0m
+saving: episode = 70
+simulate data episode 70 success! (seed = 5143)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode70.mp4`, containing [94m864[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode70/ deleted successfully.[0m
+saving: episode = 71
+simulate data episode 71 success! (seed = 5144)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode71.mp4`, containing [94m881[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode71/ deleted successfully.[0m
+saving: episode = 72
+simulate data episode 72 fail! (seed = 5145)
+saving: episode = 72
+simulate data episode 72 success! (seed = 5146)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode72.mp4`, containing [94m866[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode72/ deleted successfully.[0m
+saving: episode = 73
+simulate data episode 73 success! (seed = 5147)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode73.mp4`, containing [94m863[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode73/ deleted successfully.[0m
+saving: episode = 74
+simulate data episode 74 fail! (seed = 5148)
+saving: episode = 74
+simulate data episode 74 fail! (seed = 5149)
+saving: episode = 74
+simulate data episode 74 fail! (seed = 5150)
+saving: episode = 74
+simulate data episode 74 success! (seed = 5151)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode74.mp4`, containing [94m841[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode74/ deleted successfully.[0m
+saving: episode = 75
+simulate data episode 75 fail! (seed = 5152)
+saving: episode = 75
+simulate data episode 75 success! (seed = 5153)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode75.mp4`, containing [94m875[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode75/ deleted successfully.[0m
+saving: episode = 76
+simulate data episode 76 success! (seed = 5154)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode76.mp4`, containing [94m753[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode76/ deleted successfully.[0m
+saving: episode = 77
+simulate data episode 77 success! (seed = 5155)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode77.mp4`, containing [94m863[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode77/ deleted successfully.[0m
+saving: episode = 78
+simulate data episode 78 fail! (seed = 5156)
+saving: episode = 78
+simulate data episode 78 fail! (seed = 5157)
+saving: episode = 78
+simulate data episode 78 success! (seed = 5158)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode78.mp4`, containing [94m781[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode78/ deleted successfully.[0m
+saving: episode = 79
+simulate data episode 79 success! (seed = 5159)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode79.mp4`, containing [94m776[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode79/ deleted successfully.[0m
+saving: episode = 80
+simulate data episode 80 success! (seed = 5160)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode80.mp4`, containing [94m877[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode80/ deleted successfully.[0m
+saving: episode = 81
+simulate data episode 81 success! (seed = 5161)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode81.mp4`, containing [94m870[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode81/ deleted successfully.[0m
+saving: episode = 82
+simulate data episode 82 success! (seed = 5162)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode82.mp4`, containing [94m877[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode82/ deleted successfully.[0m
+saving: episode = 83
+simulate data episode 83 success! (seed = 5163)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode83.mp4`, containing [94m895[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode83/ deleted successfully.[0m
+saving: episode = 84
+simulate data episode 84 fail! (seed = 5164)
+saving: episode = 84
+simulate data episode 84 success! (seed = 5165)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode84.mp4`, containing [94m847[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode84/ deleted successfully.[0m
+saving: episode = 85
+simulate data episode 85 success! (seed = 5166)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode85.mp4`, containing [94m866[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode85/ deleted successfully.[0m
+saving: episode = 86
+simulate data episode 86 fail! (seed = 5167)
+saving: episode = 86
+simulate data episode 86 success! (seed = 5168)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode86.mp4`, containing [94m766[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode86/ deleted successfully.[0m
+saving: episode = 87
+simulate data episode 87 fail! (seed = 5169)
+saving: episode = 87
+simulate data episode 87 fail! (seed = 5170)
+saving: episode = 87
+simulate data episode 87 success! (seed = 5171)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode87.mp4`, containing [94m787[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode87/ deleted successfully.[0m
+saving: episode = 88
+simulate data episode 88 fail! (seed = 5172)
+saving: episode = 88
+simulate data episode 88 success! (seed = 5173)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode88.mp4`, containing [94m772[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode88/ deleted successfully.[0m
+saving: episode = 89
+simulate data episode 89 success! (seed = 5174)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode89.mp4`, containing [94m873[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode89/ deleted successfully.[0m
+saving: episode = 90
+simulate data episode 90 success! (seed = 5175)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode90.mp4`, containing [94m887[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode90/ deleted successfully.[0m
+saving: episode = 91
+simulate data episode 91 success! (seed = 5176)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode91.mp4`, containing [94m874[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode91/ deleted successfully.[0m
+saving: episode = 92
+simulate data episode 92 fail! (seed = 5177)
+saving: episode = 92
+simulate data episode 92 success! (seed = 5178)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode92.mp4`, containing [94m860[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode92/ deleted successfully.[0m
+saving: episode = 93
+simulate data episode 93 fail! (seed = 5179)
+saving: episode = 93
+simulate data episode 93 success! (seed = 5180)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode93.mp4`, containing [94m801[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode93/ deleted successfully.[0m
+saving: episode = 94
+simulate data episode 94 success! (seed = 5181)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode94.mp4`, containing [94m853[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode94/ deleted successfully.[0m
+saving: episode = 95
+simulate data episode 95 fail! (seed = 5182)
+saving: episode = 95
+simulate data episode 95 success! (seed = 5183)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode95.mp4`, containing [94m870[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode95/ deleted successfully.[0m
+saving: episode = 96
+simulate data episode 96 success! (seed = 5184)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode96.mp4`, containing [94m860[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode96/ deleted successfully.[0m
+saving: episode = 97
+simulate data episode 97 success! (seed = 5185)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode97.mp4`, containing [94m861[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode97/ deleted successfully.[0m
+saving: episode = 98
+simulate data episode 98 success! (seed = 5186)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode98.mp4`, containing [94m794[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode98/ deleted successfully.[0m
+saving: episode = 99
+simulate data episode 99 fail! (seed = 5187)
+saving: episode = 99
+simulate data episode 99 success! (seed = 5188)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode99.mp4`, containing [94m878[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode99/ deleted successfully.[0m
+saving: episode = 100
+simulate data episode 100 fail! (seed = 5189)
+saving: episode = 100
+simulate data episode 100 fail! (seed = 5190)
+saving: episode = 100
+simulate data episode 100 success! (seed = 5191)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode100.mp4`, containing [94m800[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode100/ deleted successfully.[0m
+saving: episode = 101
+simulate data episode 101 success! (seed = 5192)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode101.mp4`, containing [94m790[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode101/ deleted successfully.[0m
+saving: episode = 102
+simulate data episode 102 success! (seed = 5193)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode102.mp4`, containing [94m792[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode102/ deleted successfully.[0m
+saving: episode = 103
+simulate data episode 103 success! (seed = 5194)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode103.mp4`, containing [94m771[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode103/ deleted successfully.[0m
+saving: episode = 104
+simulate data episode 104 success! (seed = 5195)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode104.mp4`, containing [94m892[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode104/ deleted successfully.[0m
+saving: episode = 105
+simulate data episode 105 success! (seed = 5196)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode105.mp4`, containing [94m761[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode105/ deleted successfully.[0m
+saving: episode = 106
+simulate data episode 106 success! (seed = 5197)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode106.mp4`, containing [94m779[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode106/ deleted successfully.[0m
+saving: episode = 107
+simulate data episode 107 fail! (seed = 5198)
+saving: episode = 107
+simulate data episode 107 fail! (seed = 5199)
+saving: episode = 107
+simulate data episode 107 fail! (seed = 5200)
+saving: episode = 107
+simulate data episode 107 fail! (seed = 5201)
+saving: episode = 107
+simulate data episode 107 success! (seed = 5202)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode107.mp4`, containing [94m791[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode107/ deleted successfully.[0m
+saving: episode = 108
+simulate data episode 108 fail! (seed = 5203)
+saving: episode = 108
+simulate data episode 108 success! (seed = 5204)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode108.mp4`, containing [94m783[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode108/ deleted successfully.[0m
+saving: episode = 109
+simulate data episode 109 success! (seed = 5205)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode109.mp4`, containing [94m854[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode109/ deleted successfully.[0m
+saving: episode = 110
+simulate data episode 110 fail! (seed = 5206)
+saving: episode = 110
+simulate data episode 110 success! (seed = 5207)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode110.mp4`, containing [94m862[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode110/ deleted successfully.[0m
+saving: episode = 111
+simulate data episode 111 fail! (seed = 5208)
+saving: episode = 111
+simulate data episode 111 fail! (seed = 5209)
+saving: episode = 111
+simulate data episode 111 success! (seed = 5210)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode111.mp4`, containing [94m874[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode111/ deleted successfully.[0m
+saving: episode = 112
+simulate data episode 112 success! (seed = 5211)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode112.mp4`, containing [94m787[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode112/ deleted successfully.[0m
+saving: episode = 113
+simulate data episode 113 success! (seed = 5212)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode113.mp4`, containing [94m873[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode113/ deleted successfully.[0m
+saving: episode = 114
+simulate data episode 114 success! (seed = 5213)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode114.mp4`, containing [94m770[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode114/ deleted successfully.[0m
+saving: episode = 115
+simulate data episode 115 fail! (seed = 5214)
+saving: episode = 115
+simulate data episode 115 success! (seed = 5215)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode115.mp4`, containing [94m892[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode115/ deleted successfully.[0m
+saving: episode = 116
+simulate data episode 116 fail! (seed = 5216)
+saving: episode = 116
+simulate data episode 116 success! (seed = 5217)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode116.mp4`, containing [94m852[0m frames at 320×240 resolution and 30.0 FPS.
+[92mFolder ./data/stack_bowls_three/stack_bowls_three_200ep/.cache/episode116/ deleted successfully.[0m
+saving: episode = 117
+simulate data episode 117 success! (seed = 5218)
+🎬 Video is saved to `./data/stack_bowls_three/stack_bowls_three_200ep/video/episode117.mp4`, containing [94m883[0m frames at 320×240 resolution and 30.0 FPS.
